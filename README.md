@@ -1,4 +1,3 @@
-## Hi, I'm Ashwin
 
 <details>
 <summary><b>LeetCode Stats</b> </summary>
